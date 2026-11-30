@@ -63,3 +63,17 @@ button:hover {
   background-color: aqua;
   transition: background-color 0.5s ease;
 }
+
+input {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.input-check {
+  width: 1%;
+  margin-top: 0px;
+}
+
+.div-form {
+  margin-top: 12px;
+}

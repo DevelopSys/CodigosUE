@@ -9,6 +9,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.example.loginapp.databinding.ActivityMainBinding
+import com.example.loginapp.model.UserAPP
 import com.google.android.material.snackbar.Snackbar
 
 // : -> extends (de clases -> constructores) implements (interfaces)
@@ -68,8 +69,13 @@ class MainActivity : AppCompatActivity(), View.OnClickListener {
                 } else {
                     // origen (esta pantalla) destino (secondActivity)
                     // val intent: Intent = Intent(applicationContext)
-                    if (binding.editMail.text.toString() == "borja@gmail.com" && binding.editPass.text.toString() == "1234"){
+                    if (binding.editMail.text.toString() == "borja@gmail.com" && binding.editPass.text.toString() == "1234") {
                         val intent: Intent = Intent(this, SecondActivity::class.java)
+                        val user = UserAPP(
+                            binding.editMail.text.toString(),
+                            binding.editPass.text.toString()
+                        )
+                        intent.putExtra("userLogin", user)
                         startActivity(intent)
                     } else {
                         Snackbar.make(
@@ -80,7 +86,6 @@ class MainActivity : AppCompatActivity(), View.OnClickListener {
                     }
                 }
             }
-
             binding.btnPass.id -> {}
             binding.btnGoogle?.id -> {}
             binding.btnFacebook?.id -> {}

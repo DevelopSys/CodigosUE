@@ -8,4 +8,9 @@
     <string name="text_app" translatable="false">SIGN IN</string>
     <string name="snack_empty_data">No hay datos en alguno de los campos</string>
     <string name="snack_login">Error en login</string>
+    <string-array name="spinner_gender">
+        <item>Todos</item>
+        <item>Masculino</item>
+        <item>Femenino</item>
+    </string-array>
 </resources>

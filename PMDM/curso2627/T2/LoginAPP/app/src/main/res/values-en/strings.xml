@@ -7,4 +7,9 @@
     <string name="btn_pass">Forget pass</string>
     <string name="snack_empty_data">Empty data</string>
     <string name="snack_login">Login error</string>
+    <string-array name="spinner_gender">
+        <item>All</item>
+        <item>Male</item>
+        <item>Female</item>
+    </string-array>
 </resources>

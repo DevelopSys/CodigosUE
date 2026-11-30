@@ -9,11 +9,54 @@
   <body>
     <nav class="menu">
       <ul>
-        <li><a href=".">Home</a></li>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about.html">About</a></li>
         <li><a href="./contact.html">Conctact</a></li>
         <li><a href="./form.html">Form</a></li>
       </ul>
     </nav>
-    <main class="container"></main>
+    <main class="container">
+      <form action="https://httpbin.org/get" method="get">
+        <div class="div-form producto">
+          <label>Introduce tu nombre</label>
+          <input placeholder="Introduce tu nombre" type="text" />
+        </div>
+        <div class="div-form producto">
+          <label>Introduce tu mail</label>
+          <input placeholder="Introduce tu mail" type="email" />
+        </div>
+        <div class="div-form producto">
+          <label for="checkExperiencia">Edad</label>
+          <input
+            placeholder="Introduce tu edad"
+            type="number"
+            max="90"
+            min="0"
+          />
+        </div>
+        <div class="div-form producto">
+          <label>Pass</label>
+          <input placeholder="Introduce tu pass" type="password" />
+        </div>
+        <div class="div-form producto">
+          <label for="checkExperiencia">Experiencia</label>
+          <input type="checkbox" class="input-check" id="checkExperiencia" />
+        </div>
+        <div class="div-form producto">
+          <label>Fecha de nacimiento y genero</label>
+          <div>
+            <input type="date" style="width: 40%" />
+            <select style="width: 50%; margin-top: 12px">
+              <option value="1">Masculino</option>
+              <option value="2">Femenino</option>
+            </select>
+          </div>
+        </div>
+        <div style="align-content: center">
+          <button style="width: 50%" id="btnAdd" type="submit">Agregar</button>
+          <button style="width: 48%" id="btnClear" type="reset">Limpiar</button>
+        </div>
+      </form>
+    </main>
   </body>
 </html>
