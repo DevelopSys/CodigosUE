@@ -1,0 +1,33 @@
+XML -> 
+		almacenamiento de datos
+		exportacion de datos (comunicacion)
+		renderizacion
+
+HTML -> 
+		XML con tags definidas -> interprestadas por navegador y renderizadas
+			p, div, input, select, button, form, imagen, a
+			footer, main, aside
+
+		CSS clases o subclases o etiquetas -> estilos graficos
+			style.css -> 	<link src="./style.css">
+							<style></style>
+
+							h1 {
+								caracteristica: valor
+								caracteristica: valor
+							}
+
+							.nombreClase {
+								caracteristica: valor
+								caracteristica: valor
+							}
+			librerias -> bootstrap, via CDN head -> url
+							todo el conjunto de clases para aplicarlas directamente
+
+							<button class="clase de bootsrap">asdasd</button>
+
+							<link src="https://asdasdasdasdasdasd">
+							<script src="https://asdasdasdasad">
+
+
+		JS -> escribir codigo que dinamiza el HTML y el CSS. Funcionalidad logica
