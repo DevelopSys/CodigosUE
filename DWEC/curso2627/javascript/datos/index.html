@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
+      crossorigin="anonymous"
+    />
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Formulario contactos</h1>
+      <input
+        type="text"
+        placeholder="introduce el nombre"
+        class="form-control mb-4"
+        id="inputNombre"
+      />
+      <input
+        type="text"
+        placeholder="introduce el apellido"
+        class="form-control mb-4"
+        id="inputApellido"
+      />
+      <input
+        type="number"
+        placeholder="introduce la edad"
+        class="form-control mb-4"
+        id="inputEdad"
+      />
+      <input
+        type="text"
+        placeholder="introduce el mail"
+        class="form-control mb-4"
+        id="inputMail"
+      />
+
+      <button class="btn w-100" id="btnAdd">Agregar</button>
+      <button class="btn w-100" id="btnMostrar">Ver datos</button>
+      <button class="btn w-100" id="btnLimpiar">Limpiar datos</button>
+      <button class="btn w-100" id="btnGuardar">Guardar datos</button>
+      <button class="btn w-100" id="btnRecuperar">Recuperar datos</button>
+      <ul class="list-group" id="listaContactos"></ul>
+    </div>
+    <script src="./contact.js"></script>
+    <script src="./index.js"></script>
+  </body>
+</html>
